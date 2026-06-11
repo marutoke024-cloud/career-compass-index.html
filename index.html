@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0e16">
+  <title>POLARIS — キャリアラダー実践システム</title>
+  <meta name="description" content="「仕事を好きになる技術」のメソッドを実践・集積・管理するキャリアデザインツール">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+</head>
+<body>
+  <div id="app" data-page="home">
+    <!-- サイドバー（PC） -->
+    <aside class="side">
+      <div class="brand">
+        <span class="brand-mark">✦</span>
+        <span class="brand-name">POLARIS<small>キャリアラダー実践システム</small></span>
+      </div>
+      <nav id="sideNav" aria-label="メイン"></nav>
+      <button class="btn btn-ghost btn-small" id="settingsBtn">⚙ データ管理</button>
+      <p class="side-foot">焦りを、行動指針に変える。<br>— 仕事を好きになる技術</p>
+    </aside>
+
+    <div class="content">
+      <!-- モバイルヘッダー -->
+      <header class="mhead">
+        <span class="brand-name">✦ POLARIS</span>
+        <button class="icon-btn" id="settingsBtnM" aria-label="データ管理">⚙</button>
+      </header>
+
+      <main id="view" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <!-- モバイル下部タブ -->
+  <nav id="tabBar" aria-label="メイン（モバイル）"></nav>
+
+  <!-- 設定ダイアログ -->
+  <dialog id="settingsDlg">
+    <h2>データ管理</h2>
+    <div class="dlg-actions">
+      <button class="btn" id="expBtn">⤓ JSONエクスポート（バックアップ）</button>
+      <label class="btn file-btn">⤒ JSONインポート<input type="file" id="impInput" accept="application/json"></label>
+      <button class="btn btn-danger" id="resetBtn">すべてのデータを初期化</button>
+      <button class="btn btn-ghost" onclick="this.closest('dialog').close()">閉じる</button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+
+  <script type="module" src="js/app.js"></script>
+  <script>
+    // モバイルの設定ボタンもダイアログへ
+    document.getElementById('settingsBtnM').addEventListener('click', () =>
+      document.getElementById('settingsDlg').showModal());
+  </script>
+</body>
+</html>
