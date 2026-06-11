@@ -57,11 +57,11 @@ export function viewDashboard(el) {
     ${starfieldSVG()}
     <div class="hero-inner">
       <p class="hero-kicker">CAREER LADDER SYSTEM</p>
-      <h1 class="hero-title">焦りを、<em>行動指針</em>に変える。</h1>
+      <h1 class="hero-title">Turn anxiety<br>into <em>direction.</em></h1>
       <p class="hero-sub">ラダーのどの段に今の自分がいるかを把握するだけで、「焦り」は「行動指針」に変わります。</p>
       <div class="hero-cta">
-        <a href="#/diagnose" class="btn btn-primary">現在地を診断する</a>
-        <a href="#/log" class="btn btn-ghost">${todayLogged ? '今日のログを見る' : '今日の3行ログを書く'}</a>
+        <a href="#/diagnose" class="btn btn-primary">現在地特定</a>
+        <a href="#/log" class="btn btn-ghost">3行Log</a>
       </div>
     </div>
   </section>

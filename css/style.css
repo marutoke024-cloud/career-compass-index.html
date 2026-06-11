@@ -62,13 +62,12 @@ button { font-family: inherit; }
 }
 .brand { display: flex; align-items: center; gap: 10px; padding: 4px 8px; }
 .brand-mark {
-  width: 38px; height: 38px; border-radius: 12px; flex: none;
+  width: 40px; height: 40px; flex: none;
   display: grid; place-items: center;
-  background: var(--star-soft);
-  border: 1px solid rgba(255, 209, 102, .35);
-  color: var(--star); font-size: 18px;
-  box-shadow: 0 0 22px rgba(255, 209, 102, .18);
 }
+.logo-star { width: 100%; height: 100%; display: block; filter: drop-shadow(0 0 8px rgba(255, 209, 102, .35)); }
+.mhead .brand { padding: 0; gap: 9px; }
+.mhead .brand-mark { width: 30px; height: 30px; }
 .brand-name { font-family: var(--font-en); font-weight: 600; letter-spacing: .18em; font-size: 1.05rem; }
 .brand-name small { display: block; font-family: var(--font-body); font-weight: 400; letter-spacing: .12em; font-size: .58rem; color: var(--ink-3); }
 
@@ -173,8 +172,9 @@ main { padding: 28px clamp(16px, 4vw, 48px) 80px; max-width: 1180px; width: 100%
   color: var(--blue); margin: 0 0 14px;
 }
 .hero-title {
-  font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(1.7rem, 4.6vw, 2.9rem); line-height: 1.35; margin: 0 0 14px;
+  font-family: var(--font-en); font-weight: 600;
+  font-size: clamp(2.1rem, 6.2vw, 3.7rem); line-height: 1.04;
+  letter-spacing: -.022em; margin: 0 0 16px;
 }
 .hero-title em {
   font-style: normal;
@@ -461,6 +461,10 @@ dialog::backdrop { background: rgba(5, 7, 12, .7); backdrop-filter: blur(4px); }
 dialog h2 { font-family: var(--font-display); margin: 0 0 16px; font-size: 1.1rem; }
 .dlg-actions { display: grid; gap: 10px; }
 .dlg-actions .btn { width: 100%; }
+.dlg-note { font-size: .76rem; color: var(--ink-3); line-height: 1.6; margin: 0 0 14px; }
+#backupStatus { margin: 2px 0 0; }
+#backupStatus b { color: var(--ink-2); }
+.dlg-sep { border: none; border-top: 1px solid var(--line); margin: 6px 0; }
 .btn-danger { border-color: rgba(255, 125, 146, .4); color: var(--danger); }
 .file-btn { position: relative; overflow: hidden; }
 .file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
